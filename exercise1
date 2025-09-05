@@ -1,0 +1,10 @@
+#9-D Maria Camila Niño (05/09/25)
+#EXERCISE 1
+
+age=14
+name="Maria Camila"
+first_and_last_name = "Niño Garcia"
+counter = 0
+counter +=1
+greeting = "Hello"
+print(greeting + name + first_and_last_name)
